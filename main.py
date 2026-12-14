@@ -1,11 +1,11 @@
 import os
 
-ENTRY = """1 SHEET: front/side/3-4,smile/frown/shock,white bg; save hero. Anchor verbatim/prompt: 'Milo,round face,amber eyes,black bowl-cut,teal hoodie,mustard shorts,red shoes,3-head tall,flat2D; same face/outfit/palette/build.'
-2 SHOT: '[anchor]+[action/face]+[place/props]+[cam:close/med/wide,35mm]+[light-left]+[vector,thick outline] seed42 ref=hero' Neg:'new face/hair/outfit,extra fingers,text,watermark.'
-3 CONTINUITY: same seed/ref/shot; LoRA/adapter0.7 if any. Lock wardrobe/props/bg; change1/shot; cut on action; match eyeline; end frame=next start.
-4 SOUND: 1 voice preset/clone[warm boy,pitch+2,150wpm]. Record dialogue first,<=12w/line,0.3s pauses; lip-sync to VO,lips shut on pauses. Amb-24dB,music-18dB,duck6dB under VO; SFX only on seen hits/steps.
-5 FINISH: gen720p; pick stable face/hands; deflicker,interp12>24fps,upscale2x last; export1080x1920/16:9,H.264,24fps,AAC,-14LUFS.
-FIX: drift>ref up,motion down; swap>repeat anchor/Neg; flicker>shorten+deflicker; lips off>re-time,mouth regen."""
+ENTRY = """1 SHEET once: front/side/3-4, smile/frown/surprise, on white; save hero. Anchor verbatim every prompt: 'Pip, round face, black bowl-cut, teal hoodie, red shoes, 3 heads tall, flat 2D.'
+2 SHOT (swap [] only): '[anchor]+[action/expression]+[place/props]+[close/medium/wide]+[light left]+storybook' Negative: 'new face/hair/outfit, extra fingers, text, watermark.'
+3 CONTINUITY: same seed+hero ref 0.7 (LoRA/adapter if any); lock outfit/colours/props/background, change one thing/shot; cut on action, last frame starts next.
+4 SOUND first: record one voice (same preset/clone/pitch/speed) before animating; lines under 12 words, 0.3s pauses; lip-sync mouth, shut in pauses. Ambience -24dB, music -18dB ducked 6dB; effects only on steps/hits.
+5 FINISH: 720p, reject face/hand drift; deflicker, interpolate 12-24fps, upscale 2x last; export 1080x1920/16:9, H.264, 24fps, AAC, -14 LUFS.
+FIX drift: reference up, motion down; swap: anchor/negative; flicker: shorten+deflicker; lips: re-time, redo mouth."""
 
 
 def main():
