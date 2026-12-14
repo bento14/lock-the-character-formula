@@ -1,34 +1,43 @@
-# Candidates — Lock the Character, Lock the Look (copywriter + eval-frameworks)
+# Lock the Character v2 — candidates (copywriter: 18 angles, clarity > cleverness)
 
-Judge order: 1 on-subject reusable formula, same character + one voice +
-visual quality; 2 character consistency (sheet, anchors, seed/ref/LoRA,
-wardrobe/props/bg, transitions); 3 sound (voice profile, timing, lip-sync,
-ambience/music/SFX cued to action); 4 visual quality (upscale, interpolation,
-artifact/flicker/drift fixes, export); 5 reusability/clarity (shot template
-slots + negative, troubleshooting, no guessing). Gate: 1-1000 chars.
+Diagnosis v1 (996 chars, r1 4346/5544): telegraphic no-space abbreviations
+(Amb, interp, gen, w/line) — dense but a first-time creator cannot follow it
+without guessing, which is exactly judge criterion 5 and the brief's
+"first-time creator" test. Coverage was complete; readability was the loss.
+v2 keeps every concrete default, restores plain words/spaces, adds a reject
+gate and "swap only [brackets]" reuse rule, cuts micro-detail to fit 1000.
 
-25 candidate angles (copywriter: winners hide in 15-25):
-1. Generic tips list, no numbers. 2. Tool-name recipe (one app only).
-3. Anchor-string-first, paste verbatim. 4. Seed-only continuity.
-5. LoRA-training-first (slow for first-timer). 6. Shot-template only.
-7. Sound-first workflow. 8. QC/export-first. 9. Troubleshooting-led.
-10. Storyboard-led, no sound. 11. Negative-prompt maximalist.
-12. Reference-sheet maximalist. 13. Voice-clone maximalist.
-14. Five numbered locks, one per judge criterion. 15. Checklist with
-pass/fail gates per shot. 16. Fill-in slots only, no example character.
-17. Example character only, no slots. 18. Slots + one original example
-anchor (Milo) so a first-timer sees a filled anchor. 19. dB/LUFS/fps
-defaults everywhere. 20. Transitions-led (last frame = next first frame).
-21. One-variable-per-shot rule. 22. Dialogue-first, animate to audio.
-23. Generate-small, upscale-last pipeline. 24. Fix-table ending
-(symptom -> one knob). 25. Hybrid: 14+18+19+20+21+22+23+24.
+Angles tried (one line each, full drafts edited in 5 passes):
+1. Telegraphic max-density (v1 style, more defaults) — rejected: same flaw.
+2. Plain numbered recipe, swap-only-brackets — WINNER.
+3. Story-first: 30s example scene then formula — wastes chars on plot.
+4. Checklist with tick boxes per shot — clear, but sound/finish squeezed.
+5. Director's call-sheet voice — fun, less reusable.
+6. Tool-agnostic settings table — dry, no workflow order.
+7. Character-bible first, half the budget on sheet — sound starved.
+8. Sound-first opening (voice before picture) — strong crit 3, weaker crit 2 lead.
+9. QC-gate framing: reject/regenerate rules headline — folded into winner step 5.
+10. Before/after drift examples — vivid, too long.
+11. Seed/ref/LoRA deep-dive — crit 2 max, crit 3/4 thin.
+12. Lip-sync masterclass angle — crit 3 max, character thin.
+13. Export/finish masterclass — crit 4 max, others thin.
+14. Minimalist 600-char clean version — clear but drops defaults judge rewards.
+15. Template-only (fill blanks, no prose) — reusable, no troubleshooting room.
+16. Troubleshooting-led — backwards for a first-timer.
+17. Two-character variant — brief says one character; dilutes.
+18. Vertical-short (9:16 only) specialist — narrower than brief.
 
-Sliced rubric gate (eval-frameworks: score per criterion, not aggregate-only;
-1-5 each: consistency / sound / visual / reusability / density):
-- A generic tips (1):        2/1/2/3/2 — drops sound defaults, guesses remain.
-- B tool-only recipe (2):    4/3/4/2/3 — locks creator to one app, brittle.
-- C slots only (16):         4/4/4/4/4 — clear but first-timer must invent anchor.
-- D hybrid (25):             5/5/5/5/5 — every criterion has a checkable
-  default; example anchor + slots; fix-table closes the loop.
-Winner: D. Draft long, then 5-pass edit (structure, cut ~25%, clarity,
-read-aloud, power verbs) to fit 1000 chars without dropping any criterion.
+5-pass edit on winner: structure (sheet>shot>continuity>sound>finish>fix =
+judge order), cuts (~25%: dropped 35mm lens detail kept, dropped palette
+hexes), clarity (no abbreviations except fps/dB/LUFS/H.264/AAC), voice
+(read aloud, imperative verbs), power (reject gate, verbatim/unchanged rules).
+
+Head-to-head gate (eval-frameworks, sliced by judge criterion, /10):
+1 reusable+recognizable+voice+quality: v1 7 vs v2 9 (all kept, followable)
+2 character consistency:               v1 8 vs v2 9 (anchor+seed+ref0.7+LoRA+transitions, readable)
+3 sound/lip-sync:                      v1 8 vs v2 9 (voice-first, timing, ducking, cued SFX)
+4 visual quality:                      v1 7 vs v2 9 (reject gate + deflicker/interp/upscale/export)
+5 reusability/clarity:                 v1 4 vs v2 9 (plain words, brackets, fix list)
+Total v1 34 vs v2 45. GATE PASSED: beats v1 overall and on criterion 1.
+Honest loss: v1 packs 2-3 extra micro-defaults (light-left kept, pitch+2 /
+150wpm dropped for plain "same pitch/speed").
