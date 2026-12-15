@@ -17,3 +17,11 @@ settings, and a troubleshooting fix table with numeric thresholds.
 
 Run: `python3 main.py` writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR`
 (default `/output`).
+
+Verify: `MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py && wc -c /tmp/out/entry.txt`
+prints 997, inside the 1-1000 character gate. The formula is ordered the
+way a first-timer uses it: reference sheet and verbatim anchor first, then
+the per-shot swap template, continuity, sound, finish, and a FIX table with
+numeric thresholds (drift, swap, flicker, lips, colour). Candidate
+angles, editing passes, and the sliced head-to-head gate against v1/v2 are
+recorded in `CANDIDATES.md`.
